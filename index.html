@@ -33,5 +33,78 @@
         <button id="dispatchbtn" type="button">Dispatch Mission</button>
 
     </div>
+
+    <div id="midcards">
+        <div id="card">
+            <p class="c1">Rovers Online</p>
+            <p class="c11">6/6</p>
+            <p class="c1">Active rover units</p>
+        </div>
+
+        <div id="card">
+            <p class="c1">Average Battery</p>
+            <p class="c11">76%</p>
+            <p class="c1">Fleet battery level</p>
+        </div>
+
+        <div id="card">
+            <p class="c1">Open Alerts</p>
+            <p class="c11">0</p>
+            <p class="c1">requires attention</p>
+        </div>
+
+        <div id="card">
+            <p class="c1">Distance Today</p>
+            <p class="c11">13.6 km</p>
+            <p class="c1">Total simulated distance</p>
+        </div>
+    </div>
+
+    <div id="flt">
+  <div class="title-group">
+    <div id="fleeto">Fleet Overview</div>
+    <div id="subtext">Monitor all campus rover activities.</div>
+  </div>
+
+  <div id="fltl">
+    <span id="dot"></span>LIVE MONITORING
+  </div>
+</div>
+
+<div id="fltmgt">
+  <div class="fltmgt-header">
+    <div>
+      <h2>Fleet Management</h2>
+      <p>Campus rover information</p>
+    </div>
+    <input
+      type="search"
+      id="fltmgt-search"
+      placeholder="Search rover or zone..."
+      aria-label="Search rover or zone"
+    />
+  </div>
+
+  <div class="fltmgt-table-wrap">
+    <table class="fltmgt-table">
+      <thead>
+        <tr>
+          <th>Rover ID</th>
+          <th>Zone</th>
+          <th>Status</th>
+          <th>Battery</th>
+          <th>Temperature</th>
+          <th>Sonar Distance</th>
+          <th>Speed</th>
+        </tr>
+      </thead>
+      <tbody id="fltmgt-tbody"></tbody>
+    </table>
+  </div>
+
+  <p id="fltmgt-detail" class="fltmgt-detail">
+    Select a rover row to view its sensor readings and telemetry history.
+  </p>
+</div>
 </body>
 </html>
